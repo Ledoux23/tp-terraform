@@ -1,0 +1,28 @@
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+
+# Variables sensibles
+*.tfvars
+!terraform.tfvars.example
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform lock file : à conserver dans Git
+# .terraform.lock.hcl
+
+# Secrets
+.secrets/
+*.pem
+*.key
