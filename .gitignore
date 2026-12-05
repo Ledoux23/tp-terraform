@@ -1,0 +1,21 @@
+# Terraform providers et cache
+.terraform/
+
+# Terraform state
+*.tfstate
+*.tfstate.*
+
+# Terraform plans
+*.tfplan
+
+# Variables sensibles
+*.tfvars
+*.tfvars.json
+
+# Logs
+crash.log
+crash.*.log
+
+# Configuration locale
+.terraformrc
+terraform.rc
