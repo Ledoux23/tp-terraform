@@ -213,19 +213,25 @@ Note : ce README reprend les paramètres et les résultats effectivement retrouv
 
 ## .gitignore
 
-    # Terraform
+    # Terraform providers et cache
     .terraform/
+    
+    # Terraform state
     *.tfstate
     *.tfstate.*
+    
+    # Terraform plans
     *.tfplan
-    crash.log
-    crash.*.log
-
-    # Fichiers contenant des variables sensibles
+    
+    # Variables sensibles
     *.tfvars
     *.tfvars.json
-
-    # Fichiers de configuration locale
+    
+    # Logs
+    crash.log
+    crash.*.log
+    
+    # Configuration locale
     .terraformrc
     terraform.rc
 
