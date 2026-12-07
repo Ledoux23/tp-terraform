@@ -1,0 +1,21 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+
+# Variables
+*.tfvars
+!terraform.tfvars.example
+
+# Logs
+crash.log
+crash.*.log
+
+# Secrets et clés privées
+.secrets/
+*.pem
+*.key
+
+# Fichiers générés
+infos_ec2.txt
