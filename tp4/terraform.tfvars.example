@@ -1,0 +1,12 @@
+aws_region    = "us-east-1"
+instance_type = "t3.micro"
+key_name      = "YOUR_KEY_PAIR_NAME"
+
+private_key_path = "/path/to/your/private-key.pem"
+
+aws_common_tag = {
+  Name        = "ec2-michtene-tp4"
+  Project     = "Terraform-TP4"
+  Environment = "Dev"
+  ManagedBy   = "Terraform"
+}
