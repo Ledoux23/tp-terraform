@@ -26,17 +26,11 @@ provider "aws" {
 module "ec2" {
   source = "../modules/ec2module"
 
-  instance_type    = "t3.micro"
-  key_name         = "devops-michtene"
-  private_key_path = "/home/micht/.ssh/devops-michtene.pem"
-  sg_name          = "ec2-michtene-dev-sg"
-
-  aws_common_tag = {
-    Name        = "ec2-michtene-dev-tp6"
-    Project     = "Terraform-TP6"
-    Environment = "Dev"
-    ManagedBy   = "Terraform"
-  }
+  instance_type    = var.instance_type
+  key_name         = var.key_name
+  private_key_path = var.private_key_path
+  sg_name          = var.sg_name
+  aws_common_tag   = var.aws_common_tag
 }
 
 # Outputs de l'environnement Dev

@@ -6,7 +6,8 @@
 crash.log
 crash.*.log
 
-# Variables sensibles
+# Fichiers de variables sensibles : ignorer les vrais fichiers,
+# mais conserver les modèles d'exemple 
 *.tfvars
 !*.tfvars.example
 
